@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Eduarte Inloopcollege Maker",
+  "version": "0.9.8",
+  "description": "Maakt inloopcolleges aan in de Eduarte-agenda: meerdere datums en tijdslots in één keer, met automatische inschrijfperiode en groep.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://rocmn.educus.nl/*",
+        "https://rocmn-docent.educus.nl/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
